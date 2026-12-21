@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minecraft Tools</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Minecraft Tools</h1>
+    <button id="tema-btn">🌙Dark/☀Light</button>
+
+    <section id="enchant">
+      <h2>Enchant Info</h2>
+      <input id="cari" placeholder="Search Enchant..." />
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Maximum</th>
+            <th>For</th>
+          </tr>
+        </thead>
+        <tbody id="isi-tabel"></tbody>
+      </table>
+    </section>
+
+    <section id="coords">
+      <h2>Coordinates</h2>
+      <input id="x" type="number" placeholder="x" />
+      <input id="y" type="number" placeholder="y" />
+      <input id="z" type="number" placeholder="z" />
+      <div id="hasil-coords"></div>
+    </section>
+
+    <section id="waypoint">
+      <h2>Waypoints</h2>
+      <input id="wp-name" placeholder="Name" />
+      <input id="wp-x" type="number" placeholder="x" />
+      <input id="wp-y" type="number" placeholder="y" />
+      <input id="wp-z" type="number" placeholder="z" />
+      <select id="wp-dim">
+        <option>Overworld</option>
+        <option>Nether</option>
+        <option>The End</option>
+      </select>
+      <button id="wp-add">Add</button>
+      <ul id="wp-list"></ul>
+    </section>
+
+    <section id="slime">
+      <h2>Slime Chunk</h2>
+      <p>Java Edition Only</p>
+      <input id="sl-seed" placeholder="Seed" />
+      <input id="sl-x" type="number" placeholder="x" />
+      <input id="sl-z" type="number" placeholder="z" />
+      <button id="sl-go">Show</button>
+      <p id="sl-info"></p>
+      <canvas id="sl-canvas" width="396" height="396"></canvas>
+    </section>
+
+    <section id="seedmap">
+      <h2>Seed Map</h2>
+      <p>
+        Seed maps need the full Minecraft world generator, so use this site:
+      </p>
+      <a
+        href="https://www.chunkbase.com/apps/seed-map"
+        target="_blank"
+        rel="noopener"
+        >Open Chunkbase</a
+      >
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
